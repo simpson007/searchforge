@@ -1,0 +1,73 @@
+{
+  "task_id": "ocr_invoice",
+  "title": "小票 OCR 的低量套餐与复核成本",
+  "query": "每月三百张褪色热敏小票，比较本地和云端 OCR 的真实单张成本。核对折扣行、负数、最低消费、重试和人工复核时间。核对近 30 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "折扣",
+    "负数",
+    "最低消费",
+    "重试",
+    "复核",
+    "褪色"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "discount",
+    "negative",
+    "minimum",
+    "retry",
+    "review",
+    "faded"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "服务与成本",
+  "sequence": 28,
+  "window_days": 30,
+  "source_hints": [
+    "财务自动化论坛",
+    "套餐修订记录"
+  ],
+  "conflict_checks": [
+    "免费额度与最低消费",
+    "字段识别与整单通过"
+  ],
+  "terms": {
+    "discount": [
+      "折扣",
+      "discount"
+    ],
+    "negative": [
+      "负数",
+      "negative"
+    ],
+    "minimum": [
+      "最低消费",
+      "minimum"
+    ],
+    "retry": [
+      "重试",
+      "retry"
+    ],
+    "review": [
+      "复核",
+      "review"
+    ],
+    "faded": [
+      "褪色",
+      "faded"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "receipt OCR negative"
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "text": "树莓派发行包提供删除接口。",
+    "age_days": 50,
+    "source_type": "first_party"
+  },
+  {
+    "text": "压缩会重写索引并回收空间。",
+    "age_days": 88,
+    "source_type": "roundup"
+  },
+  {
+    "text": "断电恢复测试中内存峰值达平时两倍。",
+    "age_days": 126,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "删除后磁盘空间保持不变。",
+    "age_days": 29,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "只有手工压缩后才有回收。",
+    "age_days": 67,
+    "source_type": "community_feedback"
+  }
+]

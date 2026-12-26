@@ -1,0 +1,27 @@
+[
+  {
+    "text": "发行包附中文模型与审计组件。",
+    "age_days": 31,
+    "source_type": "first_party"
+  },
+  {
+    "text": "预下载分词器后支持断网运行。",
+    "age_days": 8,
+    "source_type": "roundup"
+  },
+  {
+    "text": "租户按队列分组，可单独计算成本。",
+    "age_days": 30,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "升级后旧索引无法回退。",
+    "age_days": 7,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "断网首启时仍在请求分词器。",
+    "age_days": 29,
+    "source_type": "community_feedback"
+  }
+]

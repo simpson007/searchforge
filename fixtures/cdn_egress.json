@@ -1,0 +1,27 @@
+[
+  {
+    "text": "免费政策只覆盖指定区域。",
+    "age_days": 128,
+    "source_type": "first_party"
+  },
+  {
+    "text": "多段请求按次数结算。",
+    "age_days": 118,
+    "source_type": "roundup"
+  },
+  {
+    "text": "回源可开启限速。",
+    "age_days": 108,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "冷存读取增加额外费用。",
+    "age_days": 98,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "多段下载触发更多回源，免费额度比预估早耗尽。",
+    "age_days": 88,
+    "source_type": "community_feedback"
+  }
+]

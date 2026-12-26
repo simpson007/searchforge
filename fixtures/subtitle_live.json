@@ -1,0 +1,27 @@
+[
+  {
+    "text": "离线识别包支持中日混说。",
+    "age_days": 47,
+    "source_type": "first_party"
+  },
+  {
+    "text": "滑动窗口按静音断句。",
+    "age_days": 118,
+    "source_type": "roundup"
+  },
+  {
+    "text": "中日人名可提前写进词典。",
+    "age_days": 54,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "回改造成上一行重复，稳定时间增至 3 秒。",
+    "age_days": 125,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "演讲者快速换气时断句太碎，手动加入人名后回改次数下降。",
+    "age_days": 61,
+    "source_type": "community_feedback"
+  }
+]

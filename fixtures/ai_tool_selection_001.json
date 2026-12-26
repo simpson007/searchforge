@@ -1,0 +1,27 @@
+[
+  {
+    "text": "MCP 返回中文网页及原文链接。",
+    "age_days": 119,
+    "source_type": "first_party"
+  },
+  {
+    "text": "预览版搜索已开放。",
+    "age_days": 73,
+    "source_type": "roundup"
+  },
+  {
+    "text": "社区页面只返回摘要。",
+    "age_days": 27,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "回滚公告的索引延迟超过一天。",
+    "age_days": 116,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "重试也计入费用，社区帖原文已更新但摘要未变。",
+    "age_days": 70,
+    "source_type": "community_feedback"
+  }
+]

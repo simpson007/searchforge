@@ -1,0 +1,27 @@
+[
+  {
+    "text": "固件提供指令回执。",
+    "age_days": 56,
+    "source_type": "first_party"
+  },
+  {
+    "text": "重启后自动重连。",
+    "age_days": 28,
+    "source_type": "roundup"
+  },
+  {
+    "text": "测试板可配置上报周期。",
+    "age_days": 135,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "重连期间重复执行了一条指令。",
+    "age_days": 107,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "收到回执时继电器还没动作，重启后执行记录丢失。",
+    "age_days": 79,
+    "source_type": "community_feedback"
+  }
+]

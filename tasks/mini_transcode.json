@@ -1,0 +1,73 @@
+{
+  "task_id": "mini_transcode",
+  "title": "迷你主机的 HDR 硬件转码",
+  "query": "对比两种迷你主机媒体栈，要求同时转两路 HDR 到 SDR 并烧录中文字幕。核对驱动兼容、色偏、功耗和静音表现。核对近 30 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "转码",
+    "字幕",
+    "驱动",
+    "色偏",
+    "功耗",
+    "噪声"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "transcode",
+    "subtitle",
+    "driver",
+    "color",
+    "power",
+    "noise"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "本地部署",
+  "sequence": 19,
+  "window_days": 30,
+  "source_hints": [
+    "影音玩家实测",
+    "驱动回归工单"
+  ],
+  "conflict_checks": [
+    "纯视频与烧录字幕",
+    "峰值与持续功耗"
+  ],
+  "terms": {
+    "transcode": [
+      "转码",
+      "transcode"
+    ],
+    "subtitle": [
+      "字幕",
+      "subtitle"
+    ],
+    "driver": [
+      "驱动",
+      "driver"
+    ],
+    "color": [
+      "色偏",
+      "color"
+    ],
+    "power": [
+      "功耗",
+      "power"
+    ],
+    "noise": [
+      "噪声",
+      "noise"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "HDR subtitle transcoding"
+}

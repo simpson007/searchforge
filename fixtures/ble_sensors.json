@@ -1,0 +1,27 @@
+[
+  {
+    "text": "支持后台采样。",
+    "age_days": 13,
+    "source_type": "first_party"
+  },
+  {
+    "text": "低功耗模式自动降频。",
+    "age_days": 8,
+    "source_type": "roundup"
+  },
+  {
+    "text": "日志可直接保存。",
+    "age_days": 3,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "系统升级后锁屏丢包率升高。",
+    "age_days": 43,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "三个设备同时采样会乱序，按设备时间修正后仍有丢包。",
+    "age_days": 38,
+    "source_type": "community_feedback"
+  }
+]

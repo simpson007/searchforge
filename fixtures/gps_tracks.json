@@ -1,0 +1,27 @@
+[
+  {
+    "text": "海拔修正使用离线高程包。",
+    "age_days": 57,
+    "source_type": "first_party"
+  },
+  {
+    "text": "导出时可选采样率。",
+    "age_days": 18,
+    "source_type": "roundup"
+  },
+  {
+    "text": "漂移可用速度阈值过滤。",
+    "age_days": 69,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "重采样会丢掉暂停段时间戳。",
+    "age_days": 30,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "折返处漂移变小，但导出海拔少算一段爬升。",
+    "age_days": 81,
+    "source_type": "community_feedback"
+  }
+]

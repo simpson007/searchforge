@@ -1,0 +1,73 @@
+{
+  "task_id": "esp_classroom",
+  "title": "实训教室的 MQTT 双回执",
+  "query": "两百块 ESP32 在拥挤无线环境下同时收指令，比较两个客户端近期固件。区分已收到与已执行，验证重启、重复指令和离线重连。核对近 90 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "回执",
+    "执行",
+    "重启",
+    "重复",
+    "重连",
+    "固件"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "ack",
+    "execute",
+    "reboot",
+    "duplicate",
+    "reconnect",
+    "firmware"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "硬件与物联",
+  "sequence": 21,
+  "window_days": 90,
+  "source_hints": [
+    "硬件开发板论坛",
+    "固件回归工单"
+  ],
+  "conflict_checks": [
+    "协议确认与执行完成",
+    "干净网络与拥挤现场"
+  ],
+  "terms": {
+    "ack": [
+      "回执",
+      "ack"
+    ],
+    "execute": [
+      "执行",
+      "execute"
+    ],
+    "reboot": [
+      "重启",
+      "reboot"
+    ],
+    "duplicate": [
+      "重复",
+      "duplicate"
+    ],
+    "reconnect": [
+      "重连",
+      "reconnect"
+    ],
+    "firmware": [
+      "固件",
+      "firmware"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "ESP32 MQTT reconnect"
+}

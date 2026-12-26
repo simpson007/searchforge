@@ -1,0 +1,23 @@
+{
+  "recipe_id": "community-first",
+  "description": "先找近期社区反馈和 Issue，再回到官方文档验证",
+  "stages": [
+    {
+      "provider": "github",
+      "query_suffix": " recent issues",
+      "max_results": 3
+    },
+    {
+      "provider": "community",
+      "query_suffix": " real user feedback",
+      "max_results": 3
+    },
+    {
+      "provider": "exa",
+      "query_suffix": " official limits and docs",
+      "max_results": 3
+    }
+  ],
+  "max_queries": 3,
+  "max_results": 9
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "nas_photos",
+  "title": "低功耗 NAS 的家庭相册去重",
+  "query": "在双核 NAS 离线整理五万张家庭照片，比较两套去重工具对实况照片、旋转副本、RAW 配对及可撤销合并的表现。核对近 90 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "实况",
+    "旋转",
+    "RAW",
+    "撤销",
+    "内存",
+    "离线"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "livephoto",
+    "rotate",
+    "raw",
+    "undo",
+    "ram",
+    "offline"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "本地部署",
+  "sequence": 18,
+  "window_days": 90,
+  "source_hints": [
+    "NAS 玩家论坛",
+    "相册插件问题单"
+  ],
+  "conflict_checks": [
+    "相似与重复",
+    "预览删除与原件删除"
+  ],
+  "terms": {
+    "livephoto": [
+      "实况",
+      "LivePhoto"
+    ],
+    "rotate": [
+      "旋转",
+      "rotate"
+    ],
+    "raw": [
+      "RAW"
+    ],
+    "undo": [
+      "撤销",
+      "undo"
+    ],
+    "ram": [
+      "内存",
+      "RAM"
+    ],
+    "offline": [
+      "离线",
+      "offline"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "photo duplicate LivePhoto"
+}

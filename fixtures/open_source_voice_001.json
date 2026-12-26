@@ -1,0 +1,27 @@
+[
+  {
+    "text": "维护分支提供离线安装脚本。",
+    "age_days": 24,
+    "source_type": "first_party"
+  },
+  {
+    "text": "单卡中文说话测试附音质盲听样例。",
+    "age_days": 78,
+    "source_type": "roundup"
+  },
+  {
+    "text": "回环测试需安装虚拟声卡，单卡占用约 5GB。",
+    "age_days": 42,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "升级声卡驱动后出现爆音。",
+    "age_days": 6,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "中文歌声的尾音有失真，音质不及说话模式。",
+    "age_days": 60,
+    "source_type": "community_feedback"
+  }
+]

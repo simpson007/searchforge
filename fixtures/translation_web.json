@@ -1,0 +1,27 @@
+[
+  {
+    "text": "插件支持术语表与缓存。",
+    "age_days": 36,
+    "source_type": "first_party"
+  },
+  {
+    "text": "代码区默认跳过，按字符计费。",
+    "age_days": 48,
+    "source_type": "roundup"
+  },
+  {
+    "text": "动态加载后再次滚动会重复翻译。",
+    "age_days": 60,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "新版本缓存失效。",
+    "age_days": 72,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "术语表更新后必须清空缓存。",
+    "age_days": 84,
+    "source_type": "community_feedback"
+  }
+]

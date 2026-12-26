@@ -1,0 +1,73 @@
+{
+  "task_id": "agent_mcp_001",
+  "title": "跨编程助手的本地任务接力",
+  "query": "在三款编程助手之间离线交接未完成任务，比较本地 MCP 和文件方案。切分支、修改未提交文件后检查旧测试状态、历史和脱敏。核对近 60 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "跨客户端",
+    "离线",
+    "历史",
+    "脱敏",
+    "测试状态",
+    "依赖"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "client_compatibility",
+    "offline_mode",
+    "history_archive",
+    "secret_redaction",
+    "test_provenance",
+    "dependency_cost"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "智能体与工具",
+  "sequence": 11,
+  "window_days": 60,
+  "source_hints": [
+    "客户端更新讨论",
+    "MCP 维护者工单"
+  ],
+  "conflict_checks": [
+    "已提交与未提交改动",
+    "协议兼容与实际接入"
+  ],
+  "terms": {
+    "client_compatibility": [
+      "跨客户端",
+      "client"
+    ],
+    "offline_mode": [
+      "离线",
+      "offline"
+    ],
+    "history_archive": [
+      "历史",
+      "history"
+    ],
+    "secret_redaction": [
+      "脱敏",
+      "redact"
+    ],
+    "test_provenance": [
+      "测试状态",
+      "test"
+    ],
+    "dependency_cost": [
+      "依赖",
+      "dependency"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "MCP memory resume"
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "text": "新驱动启用双路硬件转码。",
+    "age_days": 10,
+    "source_type": "first_party"
+  },
+  {
+    "text": "字幕烧录会增加功耗。",
+    "age_days": 38,
+    "source_type": "roundup"
+  },
+  {
+    "text": "校准后色偏改善，但风扇噪声增加。",
+    "age_days": 21,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "更新驱动后绿屏。",
+    "age_days": 4,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "字幕关闭时才有双路转码。",
+    "age_days": 32,
+    "source_type": "community_feedback"
+  }
+]

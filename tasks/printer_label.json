@@ -1,0 +1,73 @@
+{
+  "task_id": "printer_label",
+  "title": "跨平台中文热敏标签打印",
+  "query": "两家仓库混用 macOS 与安卓，给无厂商驱动的蓝牙热敏机打印中文标签。比较位图和原生命令的断线重印、条码可读率与走纸偏移。核对近 90 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "蓝牙",
+    "位图",
+    "中文",
+    "重印",
+    "条码",
+    "偏移"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "bluetooth",
+    "raster",
+    "chinese",
+    "reprint",
+    "barcode",
+    "offset"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "硬件与物联",
+  "sequence": 24,
+  "window_days": 90,
+  "source_hints": [
+    "仓库设备论坛",
+    "打印库设备清单"
+  ],
+  "conflict_checks": [
+    "模拟预览与纸面",
+    "发送成功与实际出纸"
+  ],
+  "terms": {
+    "bluetooth": [
+      "蓝牙",
+      "Bluetooth"
+    ],
+    "raster": [
+      "位图",
+      "raster"
+    ],
+    "chinese": [
+      "中文",
+      "Chinese"
+    ],
+    "reprint": [
+      "重印",
+      "reprint"
+    ],
+    "barcode": [
+      "条码",
+      "barcode"
+    ],
+    "offset": [
+      "偏移",
+      "offset"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "ESC POS bluetooth print"
+}

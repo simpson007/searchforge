@@ -1,0 +1,73 @@
+{
+  "task_id": "cdn_egress",
+  "title": "小型开源镜像站的流量费用",
+  "query": "为每月分发两 TB 模型文件的镜像站选对象存储组合。核对多段下载、回源、区域流量、冷存读取及本月免费政策变化。核对近 90 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "回源",
+    "多段",
+    "区域",
+    "冷存",
+    "读取",
+    "免费"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "origin",
+    "range",
+    "region",
+    "archive",
+    "retrieval",
+    "free"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "服务与成本",
+  "sequence": 30,
+  "window_days": 90,
+  "source_hints": [
+    "自托管账单社区",
+    "地区费率更新页"
+  ],
+  "conflict_checks": [
+    "免费出站与读取费",
+    "单次下载与多段请求"
+  ],
+  "terms": {
+    "origin": [
+      "回源",
+      "origin"
+    ],
+    "range": [
+      "多段",
+      "range"
+    ],
+    "region": [
+      "区域",
+      "region"
+    ],
+    "archive": [
+      "冷存",
+      "archive"
+    ],
+    "retrieval": [
+      "读取",
+      "retrieval"
+    ],
+    "free": [
+      "免费",
+      "free"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "s3 range requests"
+}

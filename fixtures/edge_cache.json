@@ -1,0 +1,27 @@
+[
+  {
+    "text": "断网时保存待同步订单。",
+    "age_days": 78,
+    "source_type": "first_party"
+  },
+  {
+    "text": "库存数字可离线展示。",
+    "age_days": 78,
+    "source_type": "roundup"
+  },
+  {
+    "text": "门店可查看失败任务。",
+    "age_days": 78,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "时钟相差十分钟导致仲裁顺序错误。",
+    "age_days": 78,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "重发后库存被扣两次，人工仲裁增加同步延迟。",
+    "age_days": 78,
+    "source_type": "community_feedback"
+  }
+]

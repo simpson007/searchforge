@@ -1,0 +1,27 @@
+[
+  {
+    "text": "多轨导入支持逐字时间戳导出。",
+    "age_days": 25,
+    "source_type": "first_party"
+  },
+  {
+    "text": "重叠语音可标记为两个声部。",
+    "age_days": 23,
+    "source_type": "roundup"
+  },
+  {
+    "text": "方言测试中多轨校准后返工约九分钟。",
+    "age_days": 21,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "两人同时发言时发生标签漂移。",
+    "age_days": 19,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "重叠片段仍需返工，导出文件只有段级时间戳。",
+    "age_days": 17,
+    "source_type": "community_feedback"
+  }
+]

@@ -1,0 +1,4 @@
+**
+!searchforge/
+searchforge/**
+!searchforge/verify.py

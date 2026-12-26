@@ -1,0 +1,27 @@
+[
+  {
+    "text": "离线地图包支持轨迹导出。",
+    "age_days": 28,
+    "source_type": "first_party"
+  },
+  {
+    "text": "拼音检索支持首字母。",
+    "age_days": 38,
+    "source_type": "roundup"
+  },
+  {
+    "text": "更新说明未列出包大小。",
+    "age_days": 3,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "偏航后重算需联网，离线只有地图。",
+    "age_days": 13,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "增量更新保留了旧称，导出轨迹缺少海拔。",
+    "age_days": 23,
+    "source_type": "community_feedback"
+  }
+]

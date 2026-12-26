@@ -1,0 +1,27 @@
+[
+  {
+    "text": "脚注定位保留在归档中。",
+    "age_days": 30,
+    "source_type": "first_party"
+  },
+  {
+    "text": "折叠代码可展开，断网后可读。",
+    "age_days": 18,
+    "source_type": "roundup"
+  },
+  {
+    "text": "修订版按内容去重。",
+    "age_days": 6,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "代码行号混入正文。",
+    "age_days": 84,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "手工补了脚注，定位仍然跳错。",
+    "age_days": 72,
+    "source_type": "community_feedback"
+  }
+]

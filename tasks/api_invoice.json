@@ -1,0 +1,73 @@
+{
+  "task_id": "api_invoice",
+  "title": "跨区模型 API 的混合计费",
+  "query": "同一批多模态请求跨两个区域运行，对比批量和缓存优惠。按最近账单核对图片折算、重试、退款和价格变更生效时间。核对近 90 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "图片",
+    "缓存",
+    "批量",
+    "重试",
+    "退款",
+    "生效"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "image",
+    "cache",
+    "batch",
+    "retry",
+    "refund",
+    "effective"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "服务与成本",
+  "sequence": 27,
+  "window_days": 90,
+  "source_hints": [
+    "账单对账帖",
+    "地区价格变更日志"
+  ],
+  "conflict_checks": [
+    "优惠叠加与互斥",
+    "调用时间与入账时间"
+  ],
+  "terms": {
+    "image": [
+      "图片",
+      "image"
+    ],
+    "cache": [
+      "缓存",
+      "cache"
+    ],
+    "batch": [
+      "批量",
+      "batch"
+    ],
+    "retry": [
+      "重试",
+      "retry"
+    ],
+    "refund": [
+      "退款",
+      "refund"
+    ],
+    "effective": [
+      "生效",
+      "effective"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "batch cached tokens"
+}

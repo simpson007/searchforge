@@ -1,0 +1,73 @@
+{
+  "task_id": "edge_cache",
+  "title": "弱网门店的离线订单同步",
+  "query": "两台平板可同时离线开单，比较嵌入式同步库和中心队列。断网一小时后验证库存冲突、设备时钟偏差、重发和人工仲裁。核对近 60 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "断网",
+    "库存",
+    "时钟",
+    "重发",
+    "仲裁",
+    "延迟"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "offline",
+    "inventory",
+    "clock",
+    "retry",
+    "merge",
+    "latency"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "本地部署",
+  "sequence": 20,
+  "window_days": 60,
+  "source_hints": [
+    "零售运维社区",
+    "同步引擎变更日志"
+  ],
+  "conflict_checks": [
+    "最后写入与业务顺序",
+    "网络恢复与库存收敛"
+  ],
+  "terms": {
+    "offline": [
+      "断网",
+      "offline"
+    ],
+    "inventory": [
+      "库存",
+      "inventory"
+    ],
+    "clock": [
+      "时钟",
+      "clock"
+    ],
+    "retry": [
+      "重发",
+      "retry"
+    ],
+    "merge": [
+      "仲裁",
+      "merge"
+    ],
+    "latency": [
+      "延迟",
+      "latency"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "offline sync conflict"
+}

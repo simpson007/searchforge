@@ -1,0 +1,27 @@
+[
+  {
+    "text": "量化模型支持长上下文。",
+    "age_days": 9,
+    "source_type": "first_party"
+  },
+  {
+    "text": "中文短提示输出稳定。",
+    "age_days": 48,
+    "source_type": "roundup"
+  },
+  {
+    "text": "默认参数适合演示。",
+    "age_days": 87,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "预填充后系统开始交换，温度升高。",
+    "age_days": 36,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "连续处理中文合同后找回率下降，交换用量超过 3GB。",
+    "age_days": 75,
+    "source_type": "community_feedback"
+  }
+]

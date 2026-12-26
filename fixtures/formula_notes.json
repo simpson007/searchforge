@@ -1,0 +1,27 @@
+[
+  {
+    "text": "本地版可处理行内公式。",
+    "age_days": 4,
+    "source_type": "first_party"
+  },
+  {
+    "text": "矩阵转写支持多行对齐，云端按页计费。",
+    "age_days": 8,
+    "source_type": "roundup"
+  },
+  {
+    "text": "手绘图保留为附件，纠错后重新编译。",
+    "age_days": 12,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "嵌套矩阵丢失右括号。",
+    "age_days": 16,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "手绘箭头容易被当成运算符。",
+    "age_days": 20,
+    "source_type": "community_feedback"
+  }
+]

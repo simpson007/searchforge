@@ -1,0 +1,27 @@
+[
+  {
+    "text": "缓存键按架构区分。",
+    "age_days": 53,
+    "source_type": "first_party"
+  },
+  {
+    "text": "增量构建减少编译时间。",
+    "age_days": 58,
+    "source_type": "roundup"
+  },
+  {
+    "text": "压缩包占用较小。",
+    "age_days": 63,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "换架构后仍然命中旧产物，复现失败。",
+    "age_days": 68,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "冷启动下载比重新编译更慢，存储费用也增加了。",
+    "age_days": 73,
+    "source_type": "community_feedback"
+  }
+]

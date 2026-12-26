@@ -1,0 +1,73 @@
+{
+  "task_id": "open_source_voice_001",
+  "title": "单卡实时音色转换的稳定性",
+  "query": "用本人录音测试消费级单卡实时变声，比较两个仍维护的开源分支。需离线复现中文歌声及说话模式，区分模型速度与声卡回环。核对近 60 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "维护",
+    "中文",
+    "单卡",
+    "回环",
+    "音质",
+    "安装"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "maintenance_status",
+    "chinese_input",
+    "consumer_gpu",
+    "realtime",
+    "audio_quality",
+    "reproducibility"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "音视频",
+  "sequence": 2,
+  "window_days": 60,
+  "source_hints": [
+    "录音棚论坛",
+    "分支合并记录"
+  ],
+  "conflict_checks": [
+    "推理耗时与回环",
+    "演示音质与长时爆音"
+  ],
+  "terms": {
+    "maintenance_status": [
+      "维护",
+      "release"
+    ],
+    "chinese_input": [
+      "中文",
+      "Chinese"
+    ],
+    "consumer_gpu": [
+      "单卡",
+      "GPU"
+    ],
+    "realtime": [
+      "回环",
+      "loopback"
+    ],
+    "audio_quality": [
+      "音质",
+      "quality"
+    ],
+    "reproducibility": [
+      "安装",
+      "install"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "voice conversion realtime GPU"
+}

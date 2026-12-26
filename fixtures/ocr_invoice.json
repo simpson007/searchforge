@@ -1,0 +1,27 @@
+[
+  {
+    "text": "支持负数及折扣行。",
+    "age_days": 37,
+    "source_type": "first_party"
+  },
+  {
+    "text": "褪色样本的复核用时更长。",
+    "age_days": 38,
+    "source_type": "roundup"
+  },
+  {
+    "text": "最低消费按月结算，重试另算。",
+    "age_days": 39,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "折扣金额被识别为正数。",
+    "age_days": 40,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "折扣行需手工复核。",
+    "age_days": 41,
+    "source_type": "community_feedback"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "text": "中文流式接口支持音色预设。",
+    "age_days": 1,
+    "source_type": "first_party"
+  },
+  {
+    "text": "关闭转换时首音约 320ms，未记录显存。",
+    "age_days": 38,
+    "source_type": "roundup"
+  },
+  {
+    "text": "安装包可本地部署，附中文样例。",
+    "age_days": 30,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "8GB 显存加载 RVC 后连续输出出现抖动。",
+    "age_days": 22,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "实录中串接音色转换后首音达到 790ms，长句抖动更明显。",
+    "age_days": 14,
+    "source_type": "community_feedback"
+  }
+]

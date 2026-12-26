@@ -1,0 +1,73 @@
+{
+  "task_id": "podcast_overlap",
+  "title": "多人播客的重叠语音分离",
+  "query": "两支麦克风录制四人方言播客，比较离线说话人分离和多轨对齐。要求导出可编辑的逐字时间轴并估算返工时间。核对近 30 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "方言",
+    "多轨",
+    "重叠",
+    "逐字",
+    "导出",
+    "返工"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "dialect",
+    "multitrack",
+    "overlap",
+    "word-level",
+    "export",
+    "correction"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "音视频",
+  "sequence": 4,
+  "window_days": 30,
+  "source_hints": [
+    "播客剪辑社区",
+    "模型卡讨论区"
+  ],
+  "conflict_checks": [
+    "干净样本与串音",
+    "词级与段级时间戳"
+  ],
+  "terms": {
+    "dialect": [
+      "方言",
+      "dialect"
+    ],
+    "multitrack": [
+      "多轨",
+      "multitrack"
+    ],
+    "overlap": [
+      "重叠",
+      "overlap"
+    ],
+    "word-level": [
+      "逐字",
+      "word-level"
+    ],
+    "export": [
+      "导出",
+      "export"
+    ],
+    "correction": [
+      "返工",
+      "correction"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "speaker diarization overlap"
+}

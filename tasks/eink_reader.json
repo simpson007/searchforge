@@ -1,0 +1,73 @@
+{
+  "task_id": "eink_reader",
+  "title": "墨水屏离线朗读与跟读高亮",
+  "query": "旧版 Android 墨水屏阅读双语 EPUB，要求飞行模式朗读和逐句高亮。找出竖排文本、休眠恢复及低刷新率下的可用组合。核对近 60 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "竖排",
+    "朗读",
+    "高亮",
+    "休眠",
+    "刷新",
+    "离线"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "vertical",
+    "tts",
+    "highlight",
+    "sleep",
+    "refresh",
+    "offline"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "音视频",
+  "sequence": 5,
+  "window_days": 60,
+  "source_hints": [
+    "电子书固件论坛",
+    "无障碍插件讨论"
+  ],
+  "conflict_checks": [
+    "在线与离线语音包",
+    "模拟器与实机残影"
+  ],
+  "terms": {
+    "vertical": [
+      "竖排",
+      "vertical"
+    ],
+    "tts": [
+      "朗读",
+      "TTS"
+    ],
+    "highlight": [
+      "高亮",
+      "highlight"
+    ],
+    "sleep": [
+      "休眠",
+      "sleep"
+    ],
+    "refresh": [
+      "刷新",
+      "refresh"
+    ],
+    "offline": [
+      "离线",
+      "offline"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "EPUB TTS highlight"
+}

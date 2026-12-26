@@ -1,0 +1,27 @@
+[
+  {
+    "text": "弃用公告列出回退窗口。",
+    "age_days": 15,
+    "source_type": "first_party"
+  },
+  {
+    "text": "兼容旧参数名称。",
+    "age_days": 78,
+    "source_type": "roundup"
+  },
+  {
+    "text": "示例仅展示单工具。",
+    "age_days": 51,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "流式并行调用偶发参数截断。",
+    "age_days": 24,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "重试后仍有空参数，临时回退到串行调用。",
+    "age_days": 87,
+    "source_type": "community_feedback"
+  }
+]

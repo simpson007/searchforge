@@ -1,0 +1,73 @@
+{
+  "task_id": "vector_delta",
+  "title": "离线向量库的增量删除",
+  "query": "在树莓派上保存十万条中英笔记，比较嵌入式向量索引的删除、压缩和断电恢复。用删除后再次检索及磁盘实际回收量验收。核对近 90 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "树莓派",
+    "删除",
+    "压缩",
+    "断电",
+    "回收",
+    "内存"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "arm",
+    "delete",
+    "compact",
+    "crash",
+    "reclaim",
+    "ram"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "知识检索",
+  "sequence": 9,
+  "window_days": 90,
+  "source_hints": [
+    "嵌入式数据库工单",
+    "单板机实测"
+  ],
+  "conflict_checks": [
+    "逻辑删除与空间释放",
+    "桌面与 ARM 构建"
+  ],
+  "terms": {
+    "arm": [
+      "树莓派",
+      "ARM"
+    ],
+    "delete": [
+      "删除",
+      "delete"
+    ],
+    "compact": [
+      "压缩",
+      "compact"
+    ],
+    "crash": [
+      "断电",
+      "crash"
+    ],
+    "reclaim": [
+      "回收",
+      "reclaim"
+    ],
+    "ram": [
+      "内存",
+      "RAM"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "vector index compaction"
+}

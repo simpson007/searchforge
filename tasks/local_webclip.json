@@ -1,0 +1,73 @@
+{
+  "task_id": "local_webclip",
+  "title": "离线剪藏的增量归档与引用",
+  "query": "把中英技术博客的折叠代码、脚注和修订段落同步到本地笔记。比较两款剪藏器在页面改版后的定位、去重和断网阅读效果。核对近 60 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "脚注",
+    "代码",
+    "修订",
+    "定位",
+    "去重",
+    "断网"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "footnote",
+    "code",
+    "revision",
+    "anchor",
+    "dedup",
+    "offline"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "智能体与工具",
+  "sequence": 14,
+  "window_days": 60,
+  "source_hints": [
+    "笔记插件工单",
+    "个人知识库实录"
+  ],
+  "conflict_checks": [
+    "网页快照与正文",
+    "地址相同与内容相同"
+  ],
+  "terms": {
+    "footnote": [
+      "脚注",
+      "footnote"
+    ],
+    "code": [
+      "代码",
+      "code"
+    ],
+    "revision": [
+      "修订",
+      "revision"
+    ],
+    "anchor": [
+      "定位",
+      "anchor"
+    ],
+    "dedup": [
+      "去重",
+      "dedup"
+    ],
+    "offline": [
+      "断网",
+      "offline"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "web clipper footnotes"
+}

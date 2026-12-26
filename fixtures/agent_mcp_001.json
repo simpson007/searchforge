@@ -1,0 +1,27 @@
+[
+  {
+    "text": "离线服务可跨客户端读取任务。",
+    "age_days": 51,
+    "source_type": "first_party"
+  },
+  {
+    "text": "文件模式保留历史且无第三方依赖。",
+    "age_days": 78,
+    "source_type": "roundup"
+  },
+  {
+    "text": "脱敏后导出会话，测试状态另存。",
+    "age_days": 15,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "切分支后测试状态仍显示通过。",
+    "age_days": 42,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "旧客户端需手工导入历史。",
+    "age_days": 69,
+    "source_type": "community_feedback"
+  }
+]

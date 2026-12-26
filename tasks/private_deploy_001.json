@@ -1,0 +1,73 @@
+{
+  "task_id": "private_deploy_001",
+  "title": "断网环境中的中文推理服务",
+  "query": "在一台双卡内网主机部署中文问答，比较两种推理服务。检查彻底断网后首次启动、租户隔离、审计留存、升级回退和月成本。核对近 30 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "断网",
+    "中文",
+    "租户",
+    "审计",
+    "回退",
+    "成本"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "air_gapped_deployment",
+    "chinese_quality",
+    "tenant_isolation",
+    "auditability",
+    "upgrade_path",
+    "total_cost"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "本地部署",
+  "sequence": 16,
+  "window_days": 30,
+  "source_hints": [
+    "运维复盘",
+    "容器发行说明"
+  ],
+  "conflict_checks": [
+    "预热与首次启动",
+    "升级成功与可回退"
+  ],
+  "terms": {
+    "air_gapped_deployment": [
+      "断网",
+      "offline"
+    ],
+    "chinese_quality": [
+      "中文",
+      "Chinese"
+    ],
+    "tenant_isolation": [
+      "租户",
+      "tenant"
+    ],
+    "auditability": [
+      "审计",
+      "audit"
+    ],
+    "upgrade_path": [
+      "回退",
+      "rollback"
+    ],
+    "total_cost": [
+      "成本",
+      "cost"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "vllm offline tokenizer"
+}

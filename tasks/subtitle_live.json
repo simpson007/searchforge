@@ -1,0 +1,73 @@
+{
+  "task_id": "subtitle_live",
+  "title": "双语字幕的离线断句与回改",
+  "query": "无独显笔记本给线下中日会议打双语字幕。对比增量识别和滑窗重识别，统计人名误识、回改和字幕最终稳定的时间。核对近 90 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "中日",
+    "人名",
+    "回改",
+    "断句",
+    "离线",
+    "稳定时间"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "japanese",
+    "name",
+    "revision",
+    "segmentation",
+    "offline",
+    "finalization"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "音视频",
+  "sequence": 3,
+  "window_days": 90,
+  "source_hints": [
+    "字幕组讨论",
+    "日文模型测试分支"
+  ],
+  "conflict_checks": [
+    "首次显示与最终定稿",
+    "标点与专名准确率"
+  ],
+  "terms": {
+    "japanese": [
+      "中日",
+      "Japanese"
+    ],
+    "name": [
+      "人名",
+      "name"
+    ],
+    "revision": [
+      "回改",
+      "revision"
+    ],
+    "segmentation": [
+      "断句",
+      "segmentation"
+    ],
+    "offline": [
+      "离线",
+      "offline"
+    ],
+    "finalization": [
+      "稳定时间",
+      "finalization"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "streaming ASR punctuation"
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "text": "批量接口有独立价格。",
+    "age_days": 59,
+    "source_type": "first_party"
+  },
+  {
+    "text": "图片按像素分档。",
+    "age_days": 133,
+    "source_type": "roundup"
+  },
+  {
+    "text": "控制台可查看缓存统计。",
+    "age_days": 72,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "重试订单的退款隔天才生效。",
+    "age_days": 11,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "账单中图片和缓存折扣未与批量价叠加。",
+    "age_days": 85,
+    "source_type": "community_feedback"
+  }
+]

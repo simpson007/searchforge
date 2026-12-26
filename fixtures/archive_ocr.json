@@ -1,0 +1,27 @@
+[
+  {
+    "text": "离线模型支持竖排。",
+    "age_days": 72,
+    "source_type": "first_party"
+  },
+  {
+    "text": "双栏版面可手动分区。",
+    "age_days": 48,
+    "source_type": "roundup"
+  },
+  {
+    "text": "输出字框便于定位。",
+    "age_days": 24,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "异体字被归一化，校对时找不到原字。",
+    "age_days": 90,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "先切双栏再识别可减少竖排串行，定位仍偏一列。",
+    "age_days": 66,
+    "source_type": "community_feedback"
+  }
+]

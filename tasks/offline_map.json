@@ -1,0 +1,73 @@
+{
+  "task_id": "offline_map",
+  "title": "徒步离线地图的中文地名搜索",
+  "query": "无网山区手机要搜索繁简地名、旧称和拼音，并在偏航后离线路由。比较两种地图包的增量更新代价和轨迹导出兼容性。核对近 30 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "拼音",
+    "旧称",
+    "偏航",
+    "增量",
+    "导出",
+    "离线"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "pinyin",
+    "alias",
+    "reroute",
+    "delta",
+    "gpx",
+    "offline"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "知识检索",
+  "sequence": 10,
+  "window_days": 30,
+  "source_hints": [
+    "徒步轨迹社区",
+    "地图包构建日志"
+  ],
+  "conflict_checks": [
+    "缓存命中与真正离线",
+    "图层更新与路网更新"
+  ],
+  "terms": {
+    "pinyin": [
+      "拼音",
+      "pinyin"
+    ],
+    "alias": [
+      "旧称",
+      "alias"
+    ],
+    "reroute": [
+      "偏航",
+      "reroute"
+    ],
+    "delta": [
+      "增量",
+      "delta"
+    ],
+    "gpx": [
+      "导出",
+      "GPX"
+    ],
+    "offline": [
+      "离线",
+      "offline"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "offline geocoding pinyin"
+}

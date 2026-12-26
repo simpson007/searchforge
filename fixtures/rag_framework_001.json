@@ -1,0 +1,27 @@
+[
+  {
+    "text": "混合检索支持版本过滤。",
+    "age_days": 116,
+    "source_type": "first_party"
+  },
+  {
+    "text": "扫描文本可与中文正文同时索引。",
+    "age_days": 103,
+    "source_type": "roundup"
+  },
+  {
+    "text": "表格列名会附加到每个切片。",
+    "age_days": 90,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "跨页表格缺行导致页码引用偏移。",
+    "age_days": 77,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "更换中文扫描件后需重建整章，版本过滤要先于召回。",
+    "age_days": 64,
+    "source_type": "community_feedback"
+  }
+]

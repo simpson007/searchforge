@@ -1,0 +1,79 @@
+{
+  "task_id": "rag_framework_001",
+  "title": "中文扫描讲义的混合检索",
+  "query": "比较两套中文教育 RAG 管道，在旧版教材与新扫描件共存时定位跨页表格，给出错版率、页码命中和每次增量重建成本。核对近 90 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "中文",
+    "扫描",
+    "表格",
+    "版本",
+    "混合检索",
+    "重建",
+    "页码"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "chinese_tokenization",
+    "ocr_support",
+    "table_handling",
+    "metadata_filter",
+    "hybrid_retrieval",
+    "tuning_cost",
+    "page_number"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "知识检索",
+  "sequence": 6,
+  "window_days": 90,
+  "source_hints": [
+    "版面分析失败样本",
+    "教师纠错记录"
+  ],
+  "conflict_checks": [
+    "召回与页码正确率",
+    "全量与增量成本"
+  ],
+  "terms": {
+    "chinese_tokenization": [
+      "中文",
+      "Chinese"
+    ],
+    "ocr_support": [
+      "扫描",
+      "OCR"
+    ],
+    "table_handling": [
+      "表格",
+      "table"
+    ],
+    "metadata_filter": [
+      "版本",
+      "version"
+    ],
+    "hybrid_retrieval": [
+      "混合检索",
+      "hybrid"
+    ],
+    "tuning_cost": [
+      "重建",
+      "reindex"
+    ],
+    "page_number": [
+      "页码",
+      "page"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "OCR table retrieval"
+}

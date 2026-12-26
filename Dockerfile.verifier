@@ -1,0 +1,8 @@
+FROM python:3.12.8-slim
+RUN python -m pip install --no-cache-dir --only-binary=:all: \
+    pydantic==2.10.6 orjson==3.11.5 msgspec==0.19.0 ujson==5.11.0 \
+    Markdown==3.10.2 markdown-it-py==4.0.0 mdurl==0.1.2 mistune==3.1.4 \
+    pypdf==6.9.1 PyMuPDF==1.27.2.3
+COPY searchforge/verify.py /opt/verify.py
+USER 65534:65534
+ENTRYPOINT ["python", "-I", "-B", "/opt/verify.py"]

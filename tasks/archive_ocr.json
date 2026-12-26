@@ -1,0 +1,73 @@
+{
+  "task_id": "archive_ocr",
+  "title": "繁体竖排档案 OCR 与异体字",
+  "query": "为地方志扫描件选择离线 OCR，比较双栏竖排阅读顺序、异体字保留和原图定位。要求拿同页不同版本输出做复核。核对近 60 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "竖排",
+    "异体字",
+    "双栏",
+    "定位",
+    "离线",
+    "校对"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "vertical",
+    "variant",
+    "columns",
+    "bbox",
+    "offline",
+    "proofread"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "知识检索",
+  "sequence": 8,
+  "window_days": 60,
+  "source_hints": [
+    "古籍数字化论坛",
+    "字库维护者工单"
+  ],
+  "conflict_checks": [
+    "繁简转换与原字保留",
+    "单栏与双栏识别"
+  ],
+  "terms": {
+    "vertical": [
+      "竖排",
+      "vertical"
+    ],
+    "variant": [
+      "异体字",
+      "variant"
+    ],
+    "columns": [
+      "双栏",
+      "columns"
+    ],
+    "bbox": [
+      "定位",
+      "bbox"
+    ],
+    "offline": [
+      "离线",
+      "offline"
+    ],
+    "proofread": [
+      "校对",
+      "proofread"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "vertical Chinese OCR"
+}

@@ -1,0 +1,73 @@
+{
+  "task_id": "agent_resume",
+  "title": "长任务 Agent 的断点恢复",
+  "query": "比较两种本地 Agent 编排器在长文档任务中间重启后的行为；要恢复人工审核点、避免重复生成附件并核算重跑费用。核对近 30 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "重启",
+    "审核",
+    "附件",
+    "重复",
+    "费用",
+    "检查点"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "restart",
+    "approval",
+    "artifact",
+    "duplicate",
+    "cost",
+    "checkpoint"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "智能体与工具",
+  "sequence": 13,
+  "window_days": 30,
+  "source_hints": [
+    "编排器迁移指南",
+    "失败任务复盘"
+  ],
+  "conflict_checks": [
+    "状态恢复与副作用重放",
+    "进程内与跨机器恢复"
+  ],
+  "terms": {
+    "restart": [
+      "重启",
+      "restart"
+    ],
+    "approval": [
+      "审核",
+      "approval"
+    ],
+    "artifact": [
+      "附件",
+      "artifact"
+    ],
+    "duplicate": [
+      "重复",
+      "duplicate"
+    ],
+    "cost": [
+      "费用",
+      "cost"
+    ],
+    "checkpoint": [
+      "检查点",
+      "checkpoint"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "LangGraph resume interrupt"
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "text": "检查点可在重启后恢复。",
+    "age_days": 7,
+    "source_type": "first_party"
+  },
+  {
+    "text": "人工审核节点可暂停。",
+    "age_days": 23,
+    "source_type": "roundup"
+  },
+  {
+    "text": "附件默认保存到临时目录，重启后需复制。",
+    "age_days": 39,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "审核放行后重复生成了附件。",
+    "age_days": 10,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "恢复只省下模型费用，外部任务仍重复执行。",
+    "age_days": 26,
+    "source_type": "community_feedback"
+  }
+]

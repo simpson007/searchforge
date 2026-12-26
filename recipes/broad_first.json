@@ -1,0 +1,23 @@
+{
+  "recipe_id": "broad-first",
+  "description": "先用通用搜索发现候选，再补少量官方资料",
+  "stages": [
+    {
+      "provider": "tavily",
+      "query_suffix": " broad overview",
+      "max_results": 3
+    },
+    {
+      "provider": "exa",
+      "query_suffix": " official docs",
+      "max_results": 3
+    },
+    {
+      "provider": "tavily",
+      "query_suffix": " hands-on benchmark 实测",
+      "max_results": 3
+    }
+  ],
+  "max_queries": 3,
+  "max_results": 9
+}

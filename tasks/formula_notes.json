@@ -1,0 +1,73 @@
+{
+  "task_id": "formula_notes",
+  "title": "手写数学讲义转 LaTeX",
+  "query": "平板导出的中英混排数学笔记要转为可编辑 LaTeX，保留矩阵、手绘图和行内标注。比较本地与按页计费方案并核对人工纠错时间。核对近 30 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "矩阵",
+    "手绘",
+    "行内",
+    "计费",
+    "纠错",
+    "本地"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "matrix",
+    "sketch",
+    "inline",
+    "pricing",
+    "correction",
+    "local"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "知识检索",
+  "sequence": 7,
+  "window_days": 30,
+  "source_hints": [
+    "数学排版论坛",
+    "手写公式数据集讨论"
+  ],
+  "conflict_checks": [
+    "印刷与手写",
+    "识别率与可编译率"
+  ],
+  "terms": {
+    "matrix": [
+      "矩阵",
+      "matrix"
+    ],
+    "sketch": [
+      "手绘",
+      "sketch"
+    ],
+    "inline": [
+      "行内",
+      "inline"
+    ],
+    "pricing": [
+      "计费",
+      "pricing"
+    ],
+    "correction": [
+      "纠错",
+      "correction"
+    ],
+    "local": [
+      "本地",
+      "local"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "handwritten latex matrix"
+}

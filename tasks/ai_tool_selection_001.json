@@ -1,0 +1,78 @@
+{
+  "task_id": "ai_tool_selection_001",
+  "title": "中文搜索 MCP 的时效与费用",
+  "query": "让两套搜索 MCP 追踪一个刚发布中文插件的改名和回滚。比较索引延迟、社区覆盖、原文锚点和失败重试后的真实费用。核对近 90 天内的更新与实测，注明版本和环境；证据不足时标明缺口。",
+  "requirements": [
+    "中文",
+    "MCP",
+    "延迟",
+    "社区",
+    "费用",
+    "原文",
+    "回滚"
+  ],
+  "required_source_types": [
+    "first_party",
+    "github_issue",
+    "community_feedback",
+    "technical_blog"
+  ],
+  "hidden_facets": [
+    "chinese_support",
+    "mcp_support",
+    "freshness",
+    "community_feedback",
+    "pricing",
+    "citation_traceability",
+    "rollback"
+  ],
+  "as_of": "2026-12-26",
+  "weights": {
+    "richness": 0.35,
+    "diversity": 0.25,
+    "freshness": 0.15,
+    "coverage": 0.25
+  },
+  "category": "智能体与工具",
+  "sequence": 12,
+  "window_days": 90,
+  "source_hints": [
+    "中文插件论坛",
+    "供应商更新日志"
+  ],
+  "conflict_checks": [
+    "账单与标价",
+    "索引日期与发布日期"
+  ],
+  "terms": {
+    "chinese_support": [
+      "中文",
+      "Chinese"
+    ],
+    "mcp_support": [
+      "MCP"
+    ],
+    "freshness": [
+      "延迟",
+      "latency"
+    ],
+    "community_feedback": [
+      "社区",
+      "forum"
+    ],
+    "pricing": [
+      "费用",
+      "pricing"
+    ],
+    "citation_traceability": [
+      "原文",
+      "citation"
+    ],
+    "rollback": [
+      "回滚",
+      "rollback"
+    ]
+  },
+  "version": "2026.12",
+  "issue_query": "MCP web search citations"
+}

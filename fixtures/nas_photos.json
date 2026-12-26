@@ -1,0 +1,27 @@
+[
+  {
+    "text": "离线扫描支持 RAW 预览。",
+    "age_days": 122,
+    "source_type": "first_party"
+  },
+  {
+    "text": "旋转副本可进入相似组。",
+    "age_days": 43,
+    "source_type": "roundup"
+  },
+  {
+    "text": "撤销记录默认保留七天。",
+    "age_days": 99,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "实况照片合并时视频被拆散。",
+    "age_days": 20,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "内存占满后只剩照片，撤销仍未恢复实况配对。",
+    "age_days": 76,
+    "source_type": "community_feedback"
+  }
+]

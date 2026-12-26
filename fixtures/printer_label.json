@@ -1,0 +1,27 @@
+[
+  {
+    "text": "蓝牙通道路由支持位图模式。",
+    "age_days": 125,
+    "source_type": "first_party"
+  },
+  {
+    "text": "中文位图可避免缺字。",
+    "age_days": 13,
+    "source_type": "roundup"
+  },
+  {
+    "text": "条码留白不足会造成扫描偏移。",
+    "age_days": 36,
+    "source_type": "technical_blog"
+  },
+  {
+    "text": "断线重印时多走一张纸。",
+    "age_days": 59,
+    "source_type": "github_issue"
+  },
+  {
+    "text": "老机型中文字符缺笔画。",
+    "age_days": 82,
+    "source_type": "community_feedback"
+  }
+]
