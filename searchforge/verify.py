@@ -1,6 +1,7 @@
 """Parameterized, versioned workloads. No user code, downloaded modules or remote input."""
 
 import argparse
+import gc
 import hashlib
 import importlib.metadata
 import io
@@ -348,37 +349,47 @@ def verify(suite, size=None, digits=None, metric="median", limit_ms=None, strict
                 if suite == "schema"
                 else workload(package, data)
             )
-            for index in range(rounds + 2):
-                start = time.perf_counter_ns()
-                result = run()
-                elapsed = (time.perf_counter_ns() - start) / 1e6
-                if not correct(suite, result, expected):
+            gc.collect()
+            gc_enabled = gc.isenabled()
+            gc.disable()
+            try:
+                for index in range(rounds + 2):
+                    if index == 2:
+                        gc.collect()
+                    start = time.perf_counter_ns()
+                    result = run()
+                    elapsed = (time.perf_counter_ns() - start) / 1e6
+                    if not correct(suite, result, expected):
+                        row.update(
+                            status="failed", error="输出与预期不符", failure="correctness"
+                        )
+                        break
+                    if index >= 2:
+                        row["samples_ms"].append(round(elapsed, 6))
+                else:
+                    samples = row["samples_ms"]
+                    median = statistics.median(samples)
+                    p95 = sorted(samples)[math.ceil(0.95 * rounds) - 1]
+                    value = p95 if metric == "p95" else median
                     row.update(
-                        status="failed", error="输出与预期不符", failure="correctness"
+                        status="passed",
+                        median_ms=median,
+                        p50_ms=median,
+                        p95_ms=p95,
+                        value_ms=value,
                     )
-                    break
-                if index >= 2:
-                    row["samples_ms"].append(round(elapsed, 6))
-            else:
-                samples = row["samples_ms"]
-                median = statistics.median(samples)
-                p95 = sorted(samples)[math.ceil(0.95 * rounds) - 1]
-                value = p95 if metric == "p95" else median
-                row.update(
-                    status="passed",
-                    median_ms=median,
-                    p50_ms=median,
-                    p95_ms=p95,
-                    value_ms=value,
-                )
-                if limit_ms is not None and (
-                    value > limit_ms or (strict and value == limit_ms)
-                ):
-                    row.update(
-                        status="failed",
-                        failure="latency",
-                        error=f"{value:.4f} ms · 超出预算",
-                    )
+                    if limit_ms is not None and (
+                        value > limit_ms or (strict and value == limit_ms)
+                    ):
+                        row.update(
+                            status="failed",
+                            failure="latency",
+                            error=f"{value:.4f} ms · 超出预算",
+                        )
+            finally:
+                if gc_enabled:
+                    gc.enable()
+                gc.collect()
         except importlib.metadata.PackageNotFoundError:
             pass
         except Exception as exc:  # noqa: BLE001 - isolate library failures
